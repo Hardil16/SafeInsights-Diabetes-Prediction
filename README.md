@@ -22,25 +22,6 @@ This repository contains the source code and implementation for a liver disease 
 - Complete backend integration
 - Complete database integration
 
-## Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/XDFrost/SafeInsights-Diabetes-Prediction-Model-based-on-flask.git
-   ```
-   
-2. Change into the project directory:
-
-   ```bash
-   cd SafeInsights-Diabetes-Prediction-Model-based-on-flask
-   ```
-   
-3. Install the required dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
 
 ## Usage
 
